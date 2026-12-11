@@ -1153,6 +1153,8 @@ beatric
 beb
 beb
 bec
+bedast
+bedast
 bedeković
 bedekovčin
 bedekovčin
@@ -1369,6 +1371,7 @@ biraj
 bir
 biran
 biran
+bir
 bir
 bir
 birač
@@ -2527,6 +2530,7 @@ crt
 crtan
 crtanj
 crtanj
+crta
 crtač
 crt
 crtež
@@ -2709,6 +2713,7 @@ darkorang
 darova
 darov
 darov
+darovit
 daruj
 daruvar
 daruvar
@@ -6023,6 +6028,7 @@ gur
 gur
 gur
 gur
+gur
 gusar
 gusar
 gusjenic
@@ -7955,6 +7961,7 @@ jaz
 jazz
 jazz
 jač
+jača
 jačanj
 jačanj
 jačanj
@@ -9411,6 +9418,7 @@ kontrolir
 kontrolir
 kontrolir
 kontrolir
+kontrolir
 kontrol
 kontrol
 kontroverz
@@ -9829,6 +9837,7 @@ krešev
 krešimir
 krešimir
 kreš
+krhk
 kr
 krij
 kri
@@ -10916,6 +10925,9 @@ loš
 loš
 loš
 lošeg
+loš
+loš
+loš
 loš
 loš
 loš
@@ -12700,6 +12712,7 @@ najmoćn
 najniž
 najniž
 najniž
+najnov
 najnov
 najnov
 najnov
@@ -14752,6 +14765,7 @@ odluči
 odlučivanj
 odlučn
 odlučuj
+odluč
 odlučuj
 odlučujuć
 odlučuj
@@ -15565,6 +15579,7 @@ osiguranj
 osiguranj
 osigur
 osigur
+osigur
 osigurav
 osigurava
 osiguravanj
@@ -16067,6 +16082,7 @@ označen
 označen
 označen
 označen
+označ
 označ
 označ
 označ
@@ -16697,6 +16713,7 @@ pita
 pita
 pit
 pitk
+pitk
 piv
 piv
 pivovar
@@ -16743,6 +16760,7 @@ pjevanj
 pjevanj
 pjevanj
 pjevanj
+pjeva
 pjeva
 pjeva
 pjevač
@@ -17032,6 +17050,7 @@ poales
 pobačaj
 pobačaj
 pobijed
+pobijedi
 pobijedi
 pobijedi
 pobijedi
@@ -17380,6 +17399,7 @@ pojačan
 pojačanj
 pojačanj
 pojačan
+pojača
 pojačav
 pojedin
 pojedinc
@@ -18044,6 +18064,7 @@ posrijed
 post
 post
 posta
+posta
 postaj
 postaja
 postaja
@@ -18325,6 +18346,7 @@ potres
 potres
 potrosi
 potrošač
+potroši
 potroši
 potroši
 potroši
@@ -23459,6 +23481,7 @@ spav
 spavanj
 spavanj
 spava
+spava
 spašav
 spašavanj
 spašavanj
@@ -27133,6 +27156,8 @@ utrk
 utrk
 utrk
 utrk
+utroši
+utroši
 utvrd
 utvrd
 utvrd
@@ -28831,6 +28856,8 @@ zaražen
 zaredi
 zared
 zaređen
+zari
+zari
 zarobi
 zarobi
 zarobi
@@ -29094,6 +29121,7 @@ zdanj
 zdenk
 zdenk
 zdjelic
+zdrav
 zdrav
 zdrav
 zdrav

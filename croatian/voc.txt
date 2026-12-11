@@ -1153,6 +1153,8 @@ beatrica
 beba
 bebe
 become
+bedastijega
+bedastijemu
 bedeković
 bedekovčina
 bedekovčini
@@ -1370,6 +1372,7 @@ birali
 biran
 birani
 birao
+birasmo
 birati
 birača
 birači
@@ -2527,6 +2530,7 @@ crtama
 crtani
 crtanja
 crtanje
+crtasmo
 crtač
 crte
 crtež
@@ -2709,6 +2713,7 @@ darkorange
 darovao
 darove
 darovi
+darovitijemu
 daruje
 daruvar
 daruvara
@@ -6023,6 +6028,7 @@ gura
 gurajuci
 gurajući
 guram
+gurasmo
 gusar
 gusara
 gusjenice
@@ -7955,6 +7961,7 @@ jazu
 jazz
 jazza
 jača
+jačahu
 jačanja
 jačanje
 jačanju
@@ -9410,6 +9417,7 @@ kontroliraju
 kontrolirala
 kontrolirali
 kontrolirao
+kontrolirasmo
 kontrolirati
 kontrolom
 kontrolu
@@ -9829,6 +9837,7 @@ kreševu
 krešimir
 krešimira
 krešo
+krhkijega
 kri
 krije
 krila
@@ -10922,10 +10931,13 @@ loših
 lošija
 lošije
 lošijeg
+lošijega
 lošijem
+lošijemu
 lošiji
 lošijih
 lošijim
+lošijima
 lošijoj
 lošiju
 lošim
@@ -12704,6 +12716,7 @@ najnovija
 najnovije
 najnovijeg
 najnovijega
+najnovijemu
 najnoviji
 najnovijih
 najnovijim
@@ -14752,6 +14765,7 @@ odlučiti
 odlučivanja
 odlučno
 odlučuje
+odlučujte
 odlučuju
 odlučujuća
 odlučujući
@@ -15564,6 +15578,7 @@ osigurana
 osiguranja
 osiguranje
 osigurao
+osigurasmo
 osigurati
 osigurava
 osiguravaju
@@ -16073,6 +16088,7 @@ označili
 označilo
 označimo
 označio
+označismo
 označit
 označite
 označiti
@@ -16697,6 +16713,7 @@ pitao
 pitati
 piti
 pitke
+pitkijemu
 piva
 pivo
 pivovare
@@ -16744,6 +16761,7 @@ pjevanje
 pjevanjem
 pjevanju
 pjevao
+pjevasmo
 pjevati
 pjevač
 pjevača
@@ -17035,6 +17053,7 @@ pobijedi
 pobijedila
 pobijedili
 pobijedio
+pobijedismo
 pobijediti
 pobijedivsi
 pobijedivši
@@ -17380,6 +17399,7 @@ pojačana
 pojačanja
 pojačanje
 pojačano
+pojačasmo
 pojačava
 pojedina
 pojedinac
@@ -18044,6 +18064,7 @@ posrijedi
 post
 posta
 postadoh
+postadosmo
 postaja
 postajala
 postajali
@@ -18328,6 +18349,7 @@ potrošača
 potrošile
 potrošili
 potrošio
+potrošismo
 potrošiti
 potrošivši
 potrošnja
@@ -23459,6 +23481,7 @@ spava
 spavanja
 spavanje
 spavao
+spavasmo
 spašava
 spašavanja
 spašavanje
@@ -27133,6 +27156,8 @@ utrka
 utrkama
 utrke
 utrku
+utroših
+utrošismo
 utvrda
 utvrde
 utvrdi
@@ -28831,6 +28856,8 @@ zaraženih
 zaredio
 zaredom
 zaređen
+zarijemo
+zarijte
 zarobila
 zarobili
 zarobio
@@ -29097,6 +29124,7 @@ zdjelice
 zdrav
 zdrave
 zdravijem
+zdravijemu
 zdravko
 zdravlja
 zdravlje
