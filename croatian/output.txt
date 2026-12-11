@@ -2659,6 +2659,7 @@ dan
 danc
 danak
 danas
+danasnj
 današnj
 današnj
 današnj
@@ -26046,6 +26047,7 @@ trup
 trup
 trup
 trust
+trzaj
 trčanj
 trčanj
 trč
@@ -29536,6 +29538,7 @@ zvuk
 zvuk
 zvuk
 zvuk
+zvuča
 zvuč
 zvučn
 zvučn

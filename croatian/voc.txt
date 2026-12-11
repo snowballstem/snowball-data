@@ -2659,6 +2659,7 @@ dana
 danaca
 danak
 danas
+danasnje
 današnja
 današnje
 današnjeg
@@ -26046,6 +26047,7 @@ trupa
 trupama
 trupe
 trust
+trzaja
 trčanje
 trčanju
 trči
@@ -29536,6 +29538,7 @@ zvukom
 zvukova
 zvukove
 zvuku
+zvučati
 zvuči
 zvučne
 zvučni
