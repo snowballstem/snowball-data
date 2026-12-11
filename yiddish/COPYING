@@ -1,27 +1,38 @@
-Spellchecking dictionary for Yiddish language.The Yiddish spell checker (YIVO) was created
-and is actualised by Simcha Taub of the ייִדיש לעבט project. It is a side effect of the works
-on creating the Yiddish language corpus. Origin: http://yiddish-sources.com/yiddish-spell-checker
+The primary source for this word list was a spellchecking dictionary from the
+Yiddish spell checker (YIVO), which was created and is actualised by Simcha
+Taub of the ייִדיש לעבט project. It is a side effect of the works on creating
+the Yiddish language corpus.
 
-Yiddish spell checker contains entries in standard YIVO orthography and is compatible 
-with the previously developed specification, which assumes not using typographic ligatures 
-in the simple text because of their special functions. This specification is currently used 
-and respected by the majority of scientific institutions and Yiddish language publishing houses.
+The webpage for this is no longer online, but can still be viewed in the
+Internet Archive's Wayback Machine:
 
-First versions of the spell checker, which were unnumbered and weren’t widely spread, 
-were based partly on Raphael A. Finkel’s MySpell dictionary available under LGPLv2+, GPLv2+ or MPLv1.1 licenses.
+https://web.archive.org/web/20231001111359/https://yiddish-sources.com/yiddish-spell-checker
 
-The spell checker is developed and distributed in three versions: as pure Hunspell files and 
-Mozilla and OpenOffice packages with the same version number. Each of them is available under 
-double licenses: GPLv3+ and Creative Commons BY-SA 3.0.
+Yiddish spell checker contains entries in standard YIVO orthography and is
+compatible with the previously developed specification, which assumes not using
+typographic ligatures in the simple text because of their special functions.
+This specification is currently used and respected by the majority of
+scientific institutions and Yiddish language publishing houses.
 
-########
-Updated by Assaf Urieli to replace certain glyphs:
+First versions of the spell checker, which were unnumbered and weren’t widely
+spread, were based partly on Raphael A. Finkel’s MySpell dictionary available
+under LGPLv2+, GPLv2+ or MPLv1.1 licenses.
+
+The spell checker is developed and distributed in three versions: as pure
+Hunspell files and Mozilla and OpenOffice packages with the same version
+number. Each of them is available under double licenses: GPLv3+ and Creative
+Commons BY-SA 3.0.
+
+The wordlist from YIVO was updated by Assaf Urieli to replace certain glyphs:
+
 - וו with װ
 - יי with ײ
 - וי with ױ
 ־ with -
 ׳ with '
-Also, added some common additions at the end of the list
 
-All updates continue to be available under the double licenses: GPLv3+ and Creative Commons BY-SA 3.0.
+Also, added some common additions were made to the list, and more recently
+10 words have been added to improve code coverage for the algorithm.
 
+All updates continue to be available under the double licenses: GPLv3+ and
+Creative Commons BY-SA 3.0.
