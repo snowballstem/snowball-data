@@ -10,6 +10,9 @@ occurrences; the second keeps only words which occur at least 50 times.
 This is a frequency list, not article text: no sentence of any article can be
 recovered from it.
 
+Three words were added by hand so the coverage report can reach rules the
+frequency list never hits: атыңыз, шахтёрлер, плащтар.
+
 output.txt was generated from voc.txt by running it through the stemmer:
 
 stemwords -l kazakh -c UTF_8 -i kazakh/voc.txt -o kazakh/output.txt
