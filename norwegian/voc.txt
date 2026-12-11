@@ -1104,6 +1104,8 @@ balkong
 balkongar
 ball
 ballonger
+baláz
+balázs
 bamble
 band
 banda
@@ -8422,6 +8424,8 @@ jorden
 jorder
 jordskjelv
 jormungand
+josef
+josefs
 jotnen
 jotnene
 jotnens
@@ -10786,6 +10790,8 @@ mannvonde
 mao
 mara
 marburg
+marc
+marcs
 margareta
 margen
 marginale
@@ -10888,6 +10894,8 @@ matlyst
 matmor
 matrestene
 matsekken
+matthij
+matthijs
 matvarer
 maurtue
 mauseth
