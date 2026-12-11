@@ -1299,6 +1299,7 @@ ancona
 and
 and't
 anderson
+andes
 andirons
 andrea
 andrea's
@@ -7413,6 +7414,7 @@ cosmetic
 cosmetics
 cosmo
 cosmography
+cosmos
 cosroe
 cost
 costard
@@ -13874,6 +13876,7 @@ geo
 geoffrey
 geoffrey's
 geography
+geologist
 geomancy
 geomantic
 geometrical
@@ -28811,6 +28814,7 @@ shaken
 shakes
 shakespeare
 shakespeare's
+shakespeare's'
 shakespearean
 shakespeere
 shakest
@@ -29556,6 +29560,7 @@ skirr
 skirt
 skirted
 skirts
+skis
 skittish
 skomaker
 skull
@@ -33271,6 +33276,7 @@ trod
 trodden
 trode
 troilus
+troilus'
 trojan
 trojans
 troll
