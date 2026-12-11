@@ -3721,6 +3721,7 @@ alapuro
 alapuron
 alapää
 alapäähän
+alapäähänkin
 alapään
 alapäässä
 alapäästä
@@ -8621,6 +8622,7 @@ arkangelissa
 arkangelista
 arkanin
 arkansas
+arkansas'han
 arkansasissa
 arkea
 arkeen
@@ -81408,6 +81410,7 @@ vastaaviin
 vastaavissa
 vastaavista
 vastahakoisesti
+vastahankaan
 vastahyökkäyksen
 vastahyökkäys
 vastainen

@@ -12,6 +12,8 @@ voc.txt is a merge of data from:
 * Some hand-picked examples to provide better coverage for particular stemmer
   rules and/or changes:
 
+    alapäähänkin
+    arkansas'han
     bodø
     bodøhön
     bodøn
@@ -74,6 +76,7 @@ voc.txt is a merge of data from:
     show'n
     show'ssa
     show'ta
+    vastahankaan
     versailles'n
 
 The word lists were merged like so:

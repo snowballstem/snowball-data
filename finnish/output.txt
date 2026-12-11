@@ -3724,6 +3724,7 @@ alap
 alap
 alap
 alap
+alap
 alar
 alaraj
 alaraj
@@ -8620,6 +8621,7 @@ arkangelinkinalue
 arkangel
 arkangel
 arkan
+arkansas
 arkansas
 arkansas
 ark
@@ -81408,6 +81410,7 @@ vastaav
 vastaav
 vastaav
 vastahakois
+vast
 vastahyökkäyks
 vastahyökkäys
 vastain
