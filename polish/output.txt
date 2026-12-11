@@ -4565,6 +4565,7 @@ chodz
 chodz
 chodz
 chodz
+chodz
 choic
 choink
 choink
@@ -5840,6 +5841,7 @@ czytan
 czytan
 czytank
 czytan
+czyt
 czyt
 czyt
 czyt
@@ -18809,6 +18811,8 @@ lech
 lechi
 lechowsk
 lech
+lec
+lec
 lec
 lec
 lec
@@ -44962,7 +44966,6 @@ st
 stał
 stał
 stał
-st
 stał
 stańczyk
 stańk
@@ -52112,7 +52115,6 @@ widz
 widz
 widz
 widz
-widz
 widział
 widz
 widz
@@ -55030,7 +55032,6 @@ wypis
 wypisywan
 wypi
 wypit
-wyp
 wyp
 wyp
 wyplat

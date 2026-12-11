@@ -4561,6 +4561,7 @@ chodziłam
 chodziło
 chodziłoby
 chodziły
+chodziłyście
 chodzą
 chodzące
 chodzący
@@ -5844,6 +5845,7 @@ czytać
 czytał
 czytała
 czytałeś
+czytałyście
 czytelnicy
 czytelniczka
 czytelnik
@@ -18811,6 +18813,8 @@ lechowski
 lechu
 leci
 leciały
+leciałyście
+leciałyśmy
 lecieć
 leclerc
 lectera
@@ -44962,7 +44966,6 @@ stały
 stałych
 stałym
 stałymi
-stałyście
 stałą
 stańczyka
 stańka
@@ -52112,7 +52115,6 @@ widział
 widziała
 widziałam
 widziałem
-widziałyśmy
 widziałą
 widzicie
 widzieli
@@ -55032,7 +55034,6 @@ wypisze
 wypity
 wypić
 wypił
-wypiłyście
 wyplatali
 wypluta
 wypoczynek
