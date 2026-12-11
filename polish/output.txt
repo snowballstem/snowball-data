@@ -3911,6 +3911,7 @@ był
 był
 był
 był
+był
 bys
 byśm
 bzdur
@@ -6704,6 +6705,7 @@ dniach
 dniam
 dnie
 dniem
+dniow
 dniow
 dniu
 dno
@@ -44960,6 +44962,7 @@ st
 stał
 stał
 stał
+st
 stał
 stańczyk
 stańk
@@ -52109,6 +52112,7 @@ widz
 widz
 widz
 widz
+widz
 widział
 widz
 widz
@@ -53439,6 +53443,7 @@ wsiadł
 wsiadł
 wsie
 wsiedl
+wsiom
 wsiądz
 wskaz
 wskazan
@@ -55025,6 +55030,7 @@ wypis
 wypisywan
 wypi
 wypit
+wyp
 wyp
 wyp
 wyplat

@@ -3910,6 +3910,7 @@ były
 byłyby
 byłych
 byłym
+byłyście
 byłą
 byś
 byśmy
@@ -6705,6 +6706,7 @@ dniami
 dnie
 dniem
 dniowej
+dniowi
 dniu
 dno
 dny
@@ -44960,6 +44962,7 @@ stały
 stałych
 stałym
 stałymi
+stałyście
 stałą
 stańczyka
 stańka
@@ -52109,6 +52112,7 @@ widział
 widziała
 widziałam
 widziałem
+widziałyśmy
 widziałą
 widzicie
 widzieli
@@ -53439,6 +53443,7 @@ wsiadł
 wsiadła
 wsie
 wsiedli
+wsiom
 wsiądzie
 wskazali
 wskazane
@@ -55027,6 +55032,7 @@ wypisze
 wypity
 wypić
 wypił
+wypiłyście
 wyplatali
 wypluta
 wypoczynek
