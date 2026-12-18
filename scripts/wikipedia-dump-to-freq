@@ -149,7 +149,6 @@ while (($title, $body) = $pages->next) {
     # whitespace before the "#" and a ":" before the link.
     next if $body =~ /^\s*#[\p{Word}-]+\s*:?\s*\[\[/;
 
-    my $raw = $body;
     if (++$c % 100000 == 0) {
 	my $e = time - $t;
 	printf STDERR "%d in %ds %d/hour : %s\n", $c, $e, int($c*3600/$e), $title;
