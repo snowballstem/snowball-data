@@ -1,4 +1,5 @@
 't
+'tis
 0d
 10d
 10s
@@ -23532,6 +23533,7 @@ pecunius
 pecus
 ped
 pedagogue
+pedagogy
 pedahzur
 pedaiah
 pedant
