@@ -1,6 +1,6 @@
 voc.txt was generated from a dump of the Azerbaijani Wikipedia like so:
 
-perl -CS scripts/wikipedia-dump-to-freq azwiki-20261201-pages-articles.xml.bz2 10 '[A-Za-z\x{c7}\x{e7}\x{18f}\x{259}\x{11e}\x{11f}\x{130}\x{131}\x{d6}\x{f6}\x{15e}\x{15f}\x{dc}\x{fc}]' > voc.freq
+perl -CS scripts/wikipedia-dump-to-freq azwiki-20261201-pages-articles.xml.bz2 10 azerbaijani > voc.freq
 scripts/freq-to-voc 90 < voc.freq > azerbaijani/voc.txt
 
 The dump is the one dated 2026-12-01 from dumps.wikimedia.org (SHA-1
@@ -11,9 +11,9 @@ occurrences; the second keeps only words which occur at least 90 times.
 This is a frequency list, not article text: no sentence of any article can be
 recovered from it.
 
-A letter is one of A-Z, a-z, Ç ç Ə ə Ğ ğ İ ı Ö ö Ş ş Ü ü (the \x{...} codes
-in the first command). The "latin" script name would also take letters such as
-é and ñ, and the apostrophe, which Azerbaijani does not use.
+A letter is one of A-Z, a-z, Ç ç Ə ə Ğ ğ İ ı Ö ö Ş ş Ü ü (the "azerbaijani"
+alphabet in the first command). The "latin" script name would also take letters
+such as é and ñ, and the apostrophe, which Azerbaijani does not use.
 
 Words are lower-cased by Perl's lc, the generic way: İ becomes i and a
 combining dot above, and I becomes i rather than ı. The stemmer takes text
