@@ -124,7 +124,7 @@ if ($file =~ /\.xml$/) {
     if ($reader_pid == 0) {
 	exec 'xz', '-dc', $file;
     }
-} elsif ($file =~ /\.xml\.zstd$/) {
+} elsif ($file =~ /\.xml\.zstd?$/) {
     $reader_pid = open $dump, '-|';
     if ($reader_pid == 0) {
 	exec 'zstd', '-dc', $file;
