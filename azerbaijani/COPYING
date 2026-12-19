@@ -1,0 +1,28 @@
+voc.txt was generated from a dump of the Azerbaijani Wikipedia like so:
+
+perl -CS scripts/wikipedia-dump-to-freq azwiki-20261201-pages-articles.xml.bz2 10 azerbaijani > voc.freq
+scripts/freq-to-voc 90 < voc.freq > azerbaijani/voc.txt
+
+The dump is the one dated 2026-12-01 from dumps.wikimedia.org (SHA-1
+38dad04e23d80f5bdfdf69050a749e19f1c4bae0).
+
+The first command extracts the article text from the dump and counts word
+occurrences; the second keeps only words which occur at least 90 times.
+This is a frequency list, not article text: no sentence of any article can be
+recovered from it.
+
+A letter is one of A-Z, a-z, Ç ç Ə ə Ğ ğ İ ı Ö ö Ş ş Ü ü (the "azerbaijani"
+alphabet in the first command). The "latin" script name would also take letters
+such as é and ñ, and the apostrophe, which Azerbaijani does not use.
+
+Words are lower-cased by Perl's lc, the generic way: İ becomes i and a
+combining dot above, and I becomes i rather than ı. The stemmer takes text
+lower-cased either way.
+
+output.txt was generated from voc.txt by running it through the stemmer:
+
+stemwords -l azerbaijani -c UTF_8 -i azerbaijani/voc.txt -o azerbaijani/output.txt
+
+Wikipedia is licensed as: https://creativecommons.org/licenses/by-sa/4.0/
+To the extent that the rights in the source text extend to this word list, the
+list is offered under the same licence.
