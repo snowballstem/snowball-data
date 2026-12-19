@@ -1,0 +1,29 @@
+Korean vocabulary
+
+The source is the full Korean Wikipedia pages-articles dump dated 2026-12-01.
+https://dumps.wikimedia.org/kowiki/20261201/kowiki-20261201-pages-articles.xml.bz2
+SHA-1 81d06dd7499b6f3203ae59fe68608612c17444d2
+
+The extraction used a Python script to count complete modern Hangul words
+in 775,434 main-namespace pages after skipping redirects. It decoded XML
+entities, removed templates, comments, references and tags, retained link
+labels except for colon links, decoded remaining HTML entities, and matched
+the Unicode regular expression \b[가-힣]+\b. It kept words occurring at least
+50 times and sorted the unique words by Unicode code point. The result is
+a list of 219,427 word types without sentences, frequencies or page order.
+
+Three additional test inputs cover selected conjugations that fell below
+the threshold (공부했습니다, 먹어요, 아름다웠다).
+
+The expected stems in output.txt were generated from voc.txt with the
+portable Korean stemmer using the following command.
+
+    stemwords -l korean -c UTF_8 -i korean/voc.txt -o korean/output.txt
+
+Attribution goes to the Korean Wikipedia contributors. Revision histories
+are available from https://ko.wikipedia.org/ and the source dump includes
+article and revision IDs. The source text is available under CC BY-SA 4.0.
+To the extent that the rights in the source text extend to this word list,
+the list is offered under the same licence.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://dumps.wikimedia.org/legal.html
