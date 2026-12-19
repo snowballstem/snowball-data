@@ -2,6 +2,7 @@
 use warnings;
 use strict;
 use autodie;
+use POSIX;
 use HTML::Entities;
 use MediaWiki::DumpFile;
 use Text::MediawikiFormat;
@@ -105,35 +106,38 @@ __END__
 }
 
 my $reader_pid = 0;
+open my $in, '<', $file;
+my $fd_to_watch = fileno($in);
 my $dump;
 if ($file =~ /\.xml$/) {
     $reader_pid = $$;
-    open $dump, '<', $file;
-} elsif ($file =~ /\.xml\.bz2$/) {
-    $reader_pid = open $dump, '-|';
-    if ($reader_pid == 0) {
-	exec 'bzip2', '-dc', $file;
-    }
-} elsif ($file =~ /\.xml\.gz$/) {
-    $reader_pid = open $dump, '-|';
-    if ($reader_pid == 0) {
-	exec 'gzip', '-dc', $file;
-    }
-} elsif ($file =~ /\.xml\.xz$/) {
-    $reader_pid = open $dump, '-|';
-    if ($reader_pid == 0) {
-	exec 'xz', '-dc', $file;
-    }
-} elsif ($file =~ /\.xml\.zstd?$/) {
-    $reader_pid = open $dump, '-|';
-    if ($reader_pid == 0) {
-	exec 'zstd', '-dc', $file;
-    }
+    $dump = $in;
 } else {
+    my @decompress;
+    if ($file =~ /\.xml\.bz2$/) {
+	@decompress = ('bzip2', '-dc');
+    } elsif ($file =~ /\.xml\.gz$/) {
+	@decompress = ('gzip', '-dc');
+    } elsif ($file =~ /\.xml\.xz$/) {
+	@decompress = ('xz', '-dc');
+    } elsif ($file =~ /\.xml\.zstd?$/) {
+	@decompress = ('zstd', '-dcf');
+    }
+    if (@decompress) {
+	$reader_pid = open $dump, '-|';
+	if ($reader_pid == 0) {
+	    POSIX::dup2($fd_to_watch, 0);
+	    exec @decompress;
+	}
+	$fd_to_watch = 0;
+    }
+}
+
+if (!defined $dump) {
     die "No handling for file type of '$file'\n";
 }
 
-my $fdinfo = "/proc/$reader_pid/fdinfo/3";
+my $fdinfo = "/proc/$reader_pid/fdinfo/$fd_to_watch";
 my $input_size = -s $file;
 
 my %f;
