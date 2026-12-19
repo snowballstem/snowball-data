@@ -159,7 +159,7 @@ while (($title, $body) = $pages->next) {
 
     if (++$c % 100000 == 0) {
 	my $e = time - $t;
-	printf STDERR "%d in %ds %d/hour : %s\n", $c, $e, int($c*3600/$e), $title;
+	printf STDERR "%d in %ds %d/hour : %s\n", $c, $e, int($c*3600/$e), $title if $e > 0;
     }
     if (defined $fdinfo && $c % 100 == 0) {
 	no autodie qw(open);
