@@ -1369,6 +1369,7 @@ asılıdır
 asılılıq
 asılılığı
 asılılığını
+asını
 asır
 asəf
 at
@@ -10093,6 +10094,8 @@ isbat
 isbn
 ishal
 isim
+isində
+isini
 islah
 islahat
 islahatlar
@@ -28795,6 +28798,11 @@ zəyəm
 üsyanından
 üsyanını
 üsyanının
+üsü
+üsündə
+üsünü
+üsünün
+üsünə
 ütt
 üz
 üzbəüz

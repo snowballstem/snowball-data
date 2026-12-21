@@ -23,6 +23,17 @@ output.txt was generated from voc.txt by running it through the stemmer:
 
 stemwords -l azerbaijani -c UTF_8 -i azerbaijani/voc.txt -o azerbaijani/output.txt
 
+A small number of hand-selected words have been added to improve coverage:
+
+    asını
+    isində
+    isini
+    üsü
+    üsündə
+    üsünü
+    üsünün
+    üsünə
+
 Wikipedia is licensed as: https://creativecommons.org/licenses/by-sa/4.0/
 To the extent that the rights in the source text extend to this word list, the
 list is offered under the same licence.
