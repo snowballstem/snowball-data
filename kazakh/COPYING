@@ -10,8 +10,10 @@ occurrences; the second keeps only words which occur at least 50 times.
 This is a frequency list, not article text: no sentence of any article can be
 recovered from it.
 
-Three words were added by hand so the coverage report can reach rules the
-frequency list never hits: атыңыз, шахтёрлер, плащтар.
+Sixteen words were added by hand so the coverage report can reach rules the
+frequency list never hits, and to test hyphens: атыңыз, шахтёрлер, плащтар,
+көксудың, горбачёвтың, бәсеңдеді, бөркі, құлпы, балқыма, гербі, үйіме, үйіңе,
+атыма, атыңа, бала-шаға, бала-шағалар.
 
 output.txt was generated from voc.txt by running it through the stemmer:
 
