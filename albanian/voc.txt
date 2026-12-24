@@ -5255,6 +5255,7 @@ bëhem
 bëhemi
 bëhen
 bëhesh
+bëhesha
 bëheshin
 bëhet
 bëhu
@@ -11891,7 +11892,14 @@ ftese
 ftesë
 ftesën
 ftesës
+ftohej
 ftohen
+ftoheni
+ftohesha
+ftoheshe
+ftoheshim
+ftoheshin
+ftoheshit
 ftohet
 ftohja
 ftohje
@@ -11914,6 +11922,7 @@ ftua
 ftuan
 ftuar
 ftuara
+ftuari
 ftuarit
 ftuarve
 fu
@@ -17103,6 +17112,7 @@ kaluar
 kaluara
 kaluarën
 kaluarës
+kaluem
 kalueshme
 kalvari
 kalvinist
@@ -20211,6 +20221,7 @@ kryqëzuara
 ksamil
 ksamilit
 kta
+kthefsh
 kthehej
 kthehem
 kthehemi
@@ -21219,6 +21230,7 @@ këtilla
 këtillë
 këto
 këtu
+këtushme
 këtyre
 këtë
 la
@@ -24165,12 +24177,14 @@ mbretëruar
 mbretërve
 mbrohej
 mbrohen
+mbroheni
 mbroheshin
 mbrohet
 mbroj
 mbrojmë
 mbrojnë
 mbrojt
+mbrojta
 mbrojte
 mbrojtes
 mbrojti
@@ -24182,6 +24196,7 @@ mbrojtjes
 mbrojtjet
 mbrojtur
 mbrojtura
+mbrojtëm
 mbrojtën
 mbrojtës
 mbrojtëse
@@ -24190,6 +24205,7 @@ mbrojtësin
 mbrojtësit
 mbrojtësja
 mbrojtësve
+mbrojtët
 mbrojë
 mbron
 mbronin
@@ -27140,6 +27156,8 @@ ndriçues
 ndriçuese
 ndrojtur
 ndroqi
+ndruajtëm
+ndruajtët
 ndrydhur
 ndryshe
 ndryshem
@@ -35313,6 +35331,8 @@ qitjes
 qivur
 qka
 qkuk
+qofsh
+qofshi
 qofshin
 qoft
 qofte
@@ -35337,6 +35357,7 @@ quaj
 quajmë
 quajnë
 quajt
+quajta
 quajti
 quajtur
 quajtura
@@ -37265,6 +37286,7 @@ rregullës
 rreh
 rrejshme
 rrejshëm
+rrejtëm
 rrema
 rreme
 rremë
@@ -37475,6 +37497,12 @@ rrogat
 rrogozhinë
 rrogozhinës
 rrogë
+rrojta
+rrojte
+rrojti
+rrojtur
+rrojtëm
+rrojtët
 rrok
 rrokja
 rrokje
@@ -37682,9 +37710,12 @@ ruajtjen
 ruajtjes
 ruajtur
 ruajtura
+ruajtë
+ruajtëm
 ruajtën
 ruajtës
 ruajtëse
+ruajtët
 ruajë
 ruan
 ruanda
@@ -39148,6 +39179,10 @@ shkodres
 shkodrën
 shkodrës
 shkodër
+shkofsh
+shkofshi
+shkofshim
+shkofshin
 shkohet
 shkoi
 shkoj
@@ -39245,6 +39280,9 @@ shkrirë
 shkritore
 shkritorja
 shkriu
+shkrofsha
+shkroheshe
+shkroheshit
 shkroi
 shkronja
 shkronjash
@@ -39259,6 +39297,8 @@ shkruaj
 shkruaja
 shkruajmë
 shkruajnë
+shkruajta
+shkruajte
 shkruajti
 shkruajtur
 shkruajtën
@@ -39281,6 +39321,12 @@ shkruhen
 shkruheshin
 shkruhet
 shku
+shkuaka
+shkuakam
+shkuakan
+shkuake
+shkuakemi
+shkuakeni
 shkuam
 shkuan
 shkuar
@@ -39435,6 +39481,8 @@ shoferi
 shoferin
 shoferit
 shoferët
+shofsha
+shofshim
 shogun
 shoguni
 shoh
@@ -40256,10 +40304,19 @@ shtëpiza
 shtërpcë
 shtërpcës
 shua
+shuaka
+shuakam
+shuakan
+shuake
+shuakemi
+shuakeni
 shuan
 shuante
 shuar
 shuara
+shuarat
+shuarave
+shuarin
 shuarja
 shuarjen
 shuarjes
@@ -42414,6 +42471,8 @@ takimit
 tako
 takohej
 takohen
+takohesha
+takoheshim
 takoheshin
 takohet
 takoi
@@ -45379,6 +45438,7 @@ vajtimit
 vajtje
 vajton
 vajtur
+vajtëm
 vajza
 vajzash
 vajzat
@@ -46688,6 +46748,7 @@ vlefshmërinë
 vlefshmërisë
 vlefshëm
 vlejnë
+vlejtur
 vlen
 vlente
 vlenë
@@ -47085,6 +47146,8 @@ vërejtjen
 vërejtjet
 vërejtur
 vërejtura
+vërejtëm
+vërejtët
 vëren
 vërente
 vërmicë
@@ -47961,6 +48024,7 @@ zgjodhi
 zgjodhën
 zgjohen
 zgjohet
+zgjohu
 zgjoi
 zgjojë
 zgjon
@@ -48120,6 +48184,7 @@ zierja
 zierje
 zierjes
 zihen
+ziheshim
 zihet
 zija
 zikaltrit

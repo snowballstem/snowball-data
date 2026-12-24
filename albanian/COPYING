@@ -4,7 +4,8 @@ perl -CS scripts/wikipedia-dump-to-freq sqwiki-latest-pages-articles.xml.bz2 10 
 scripts/freq-to-voc 20 < voc.freq | grep -v "^'" > all.words
 zcat web-sq-2026-11.tsv.gz | cut -f1 > keep.words
 hunspell -d sq_AL -G < all.words >> keep.words
-grep -Fxf keep.words all.words | grep '[aeiouyë]' > albanian/voc.txt
+grep -Fxf keep.words all.words | grep '[aeiouyë]' > wikipedia.words
+LC_ALL=C sort -u wikipedia.words added.words > albanian/voc.txt
 
 The dump used was dated 2026-11-01.
 
@@ -19,7 +20,21 @@ known if it is in the web lexicon web-sq-2026-11.tsv.gz of the albanian-stemmer
 project (https://github.com/edisnord/albanian-stemmer, data/lexicons/; words
 seen at least 5 times in Albanian web text), or if the Albanian Hunspell
 dictionary (sq_AL, version 1.2 by Luan Kelmendi) accepts it. These only select
-words: every word in voc.txt comes from the Wikipedia frequency list.
+words: these all come from the Wikipedia frequency list.
+
+65 words were then added by hand, so that the rarer endings are tested too:
+mostly rare verb forms (moods and persons an encyclopedia hardly uses),
+each found in the web lexicon or the grammar data of the albanian-stemmer
+project, or recognised by the uniparser-albanian morphological analyser:
+
+bëhesha ftohej ftoheni ftohesha ftoheshe ftoheshim ftoheshin ftoheshit ftuari
+kaluem kthefsh këtushme mbroheni mbrojta mbrojtëm mbrojtët ndruajtëm ndruajtët
+qofsh qofshi quajta rrejtëm rrojta rrojte rrojti rrojtur rrojtëm rrojtët
+ruajtë ruajtëm ruajtët shkofsh shkofshi shkofshim shkofshin shkrofsha
+shkroheshe shkroheshit shkruajta shkruajte shkuaka shkuakam shkuakan shkuake
+shkuakemi shkuakeni shofsha shofshim shuaka shuakam shuakan shuake shuakemi
+shuakeni shuarat shuarave shuarin takohesha takoheshim vajtëm vlejtur vërejtëm
+vërejtët zgjohu ziheshim
 
 output.txt was generated from voc.txt by running it through the stemmer:
 
